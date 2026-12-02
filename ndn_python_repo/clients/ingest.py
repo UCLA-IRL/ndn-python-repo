@@ -45,7 +45,7 @@ class IngestClient:
     """
 
     def __init__(self, app: NDNApp, prefix: NonStrictName, repo_name: NonStrictName,
-                 keychain: Optional[Keychain] = None):
+                 keychain: Keychain | None = None):
         """
         :param app: NDNApp.
         :param prefix: NonStrictName. The name of this client.

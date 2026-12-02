@@ -50,7 +50,7 @@ if not os.environ.get('READTHEDOCS'):
 class PutfileClient:
 
     def __init__(self, app: NDNApp, prefix: NonStrictName, repo_name: NonStrictName,
-                 keychain: Optional[Keychain] = None):
+                 keychain: Keychain | None = None):
         """
         A client to insert files into the repo.
 

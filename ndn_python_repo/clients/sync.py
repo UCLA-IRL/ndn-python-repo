@@ -19,12 +19,11 @@ from ndn.security import Keychain
 import os
 import platform
 from hashlib import sha256
-from typing import Optional
 
 class SyncClient:
 
     def __init__(self, app: NDNApp, prefix: NonStrictName, repo_name: NonStrictName,
-                 keychain: Optional[Keychain] = None):
+                 keychain: Keychain | None = None):
         """
         A client to sync the repo.
 
