@@ -6,7 +6,7 @@ from ndn.transport.dummy_face import DummyFace
 from ndn_python_repo.utils.concurrent_fetcher import concurrent_fetcher
 
 
-class ConcurrentFetcherTestSuite(object):
+class ConcurrentFetcherTestSuite:
     """
     Abstract test fixture to simulate packet send and recv.
     """

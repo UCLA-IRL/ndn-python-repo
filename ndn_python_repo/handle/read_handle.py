@@ -6,7 +6,7 @@ from ndn.security.validator import sha256_digest_checker
 from ..storage import Storage
 
 
-class ReadHandle(object):
+class ReadHandle:
     """
     ReadCommandHandle processes ordinary interests, and return corresponding data if exists.
     """
